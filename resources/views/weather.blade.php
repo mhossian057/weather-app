@@ -67,8 +67,11 @@
                     </div>
                 </div>
                 <div class="updated">Last updated: {{ $weather['updated_at'] }}</div>
+                <a class="nav-link nav-link-center" href="{{ route('weather.forecast', ['city' => $city]) }}">View 5-day forecast &rarr;</a>
             @endif
         </section>
+
+        <x-contact-section />
     </main>
 </body>
 

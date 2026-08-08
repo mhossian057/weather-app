@@ -158,6 +158,247 @@ button:hover {
     font-size: 13px;
 }
 
+.app-stack {
+    grid-template-columns: 1fr;
+    max-width: 1100px;
+    align-items: start;
+}
+
+.forecast-card {
+    width: 100%;
+}
+
+.forecast-head {
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.chart-wrap {
+    background: linear-gradient(180deg, rgba(255,255,255,0.12), rgba(255,255,255,0.04));
+    border: 1px solid rgba(255,255,255,0.18);
+    border-radius: 22px;
+    padding: 20px 20px 14px;
+    margin-bottom: 22px;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.12);
+}
+
+.chart-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.chart-title {
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+}
+
+.chart-sub {
+    font-size: 12px;
+    color: rgba(255,255,255,0.65);
+    margin-top: 2px;
+}
+
+.chart-legend {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 12px;
+    color: rgba(255,255,255,0.82);
+}
+
+.legend-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 6px;
+    vertical-align: middle;
+    box-shadow: 0 0 0 3px rgba(255,255,255,0.08);
+}
+
+.legend-max { background: #facc15; }
+.legend-min { background: #38bdf8; }
+
+.chart-canvas {
+    position: relative;
+    height: 280px;
+}
+
+.forecast-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 12px;
+}
+
+.day-card {
+    background: rgba(255,255,255,0.14);
+    border: 1px solid rgba(255,255,255,0.18);
+    padding: 14px 10px;
+    border-radius: 18px;
+    text-align: center;
+}
+
+.day-card img {
+    width: 60px;
+    height: 60px;
+    margin: 4px auto;
+    display: block;
+}
+
+.day-label {
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.date-label {
+    color: rgba(255,255,255,0.72);
+    font-size: 12px;
+    margin-top: 2px;
+}
+
+.day-temps {
+    margin-top: 4px;
+}
+
+.day-temps strong {
+    font-size: 18px;
+    margin-right: 6px;
+}
+
+.day-temps span {
+    color: rgba(255,255,255,0.7);
+    font-size: 14px;
+}
+
+.day-desc {
+    color: rgba(255,255,255,0.78);
+    font-size: 12px;
+    margin-top: 6px;
+    line-height: 1.3;
+}
+
+.nav-link {
+    display: inline-block;
+    margin-top: 16px;
+    color: #facc15;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    border-bottom: 1px solid transparent;
+    transition: 0.2s;
+}
+
+.nav-link:hover {
+    border-bottom-color: #facc15;
+}
+
+.nav-link-center {
+    display: block;
+    text-align: center;
+    margin-top: 14px;
+}
+
+.contact-card {
+    grid-column: 1 / -1;
+    margin-top: 32px;
+}
+
+.contact-head {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.contact-head h2 {
+    margin: 14px 0 8px;
+    font-size: clamp(24px, 3vw, 32px);
+}
+
+.contact-head p {
+    color: rgba(255,255,255,0.78);
+    margin: 0;
+    font-size: 15px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 0;
+}
+
+.contact-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.contact-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.contact-field label {
+    font-size: 13px;
+    font-weight: 600;
+    color: rgba(255,255,255,0.82);
+    margin-left: 4px;
+}
+
+.contact-field input,
+.contact-field textarea {
+    width: 100%;
+    border: none;
+    outline: none;
+    border-radius: 14px;
+    padding: 13px 16px;
+    font-size: 15px;
+    color: #0f172a;
+    background: rgba(255,255,255,0.96);
+    font-family: inherit;
+    resize: vertical;
+}
+
+.contact-field textarea {
+    min-height: 110px;
+}
+
+.contact-error {
+    color: #fecaca;
+    font-size: 12px;
+    margin-left: 4px;
+}
+
+.contact-success {
+    background: rgba(34,197,94,0.22);
+    border: 1px solid rgba(74,222,128,0.45);
+    color: #dcfce7;
+    padding: 12px 14px;
+    border-radius: 14px;
+    margin-bottom: 16px;
+    font-size: 14px;
+}
+
+.contact-form button {
+    align-self: flex-start;
+    padding: 13px 28px;
+}
+
+@media (max-width: 600px) {
+    .contact-row {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-form button {
+        align-self: stretch;
+    }
+}
+
 @media (max-width: 850px) {
     .app {
         grid-template-columns: 1fr;

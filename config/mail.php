@@ -115,4 +115,16 @@ return [
         'name' => env('MAIL_FROM_NAME', env('APP_NAME', 'Laravel')),
     ],
 
+    /*
+    |--------------------------------------------------------------------------
+    | Admin Recipient Address
+    |--------------------------------------------------------------------------
+    |
+    | Address that receives transactional notifications such as new contact
+    | form submissions. Falls back to the global "from" address if not set.
+    |
+    */
+
+    'admin_address' => env('MAIL_ADMIN_ADDRESS', env('MAIL_FROM_ADDRESS', 'admin@example.com')),
+
 ];
